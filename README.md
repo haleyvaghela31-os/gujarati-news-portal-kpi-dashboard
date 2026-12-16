@@ -49,6 +49,9 @@ The project uses four datasets:
 - Revenue by Subscription Type
 - Interactive Date, Activity Type and Payment Status slicers
 
+### Dashboard Overview
+![Executive KPI Dashboard](SS_1.png)
+
 ## Key Performance Indicators
 
 - Total Readers
