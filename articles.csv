@@ -1,0 +1,1501 @@
+article_id,category,publish_date,language,author_id
+50001,Sports,2025-01-01,Gujarati,2060
+50002,Lifestyle,2025-01-08,Gujarati,2017
+50003,Politics,2026-02-26,Gujarati,2057
+50004,Business,2026-11-18,English,2039
+50005,Local News,2026-03-23,Gujarati,2042
+50006,Entertainment,2026-10-21,Gujarati,2064
+50007,Entertainment,2026-08-16,Gujarati,2013
+50008,Local News,2025-07-16,Gujarati,2031
+50009,Education,2025-03-13,Gujarati,2022
+50010,Politics,2026-01-26,Gujarati,2042
+50011,Education,2026-03-10,Gujarati,2012
+50012,Local News,2026-06-23,Gujarati,2009
+50013,Business,2025-12-31,Gujarati,2053
+50014,Local News,2026-10-06,Gujarati,2005
+50015,Business,2026-08-13,Gujarati,2032
+50016,Local News,2026-02-14,English,2074
+50017,Business,2026-01-21,Gujarati,2075
+50018,Politics,2025-01-14,Gujarati,2014
+50019,Local News,2026-06-30,Gujarati,2070
+50020,Education,2026-04-21,Gujarati,2026
+50021,Sports,2026-09-19,Gujarati,2015
+50022,Sports,2025-03-07,Gujarati,2038
+50023,Business,2025-04-13,Gujarati,2037
+50024,Sports,2026-04-15,Gujarati,2029
+50025,Technology,2025-12-09,Gujarati,2033
+50026,Sports,2026-02-15,Gujarati,2008
+50027,Lifestyle,2025-10-31,Gujarati,2020
+50028,Technology,2026-03-24,Gujarati,2015
+50029,Sports,2026-04-06,Gujarati,2070
+50030,Local News,2025-05-13,Gujarati,2038
+50031,Entertainment,2026-06-16,Gujarati,2041
+50032,Education,2025-12-12,Gujarati,2033
+50033,Local News,2026-02-07,Gujarati,2067
+50034,Local News,2026-03-08,Gujarati,2060
+50035,Politics,2026-06-05,Gujarati,2052
+50036,Education,2025-07-29,Gujarati,2024
+50037,Entertainment,2025-01-05,Gujarati,2024
+50038,Local News,2025-05-07,English,2071
+50039,Business,2026-11-07,Gujarati,2070
+50040,Education,2025-06-05,Gujarati,2022
+50041,Lifestyle,2025-06-24,Gujarati,2026
+50042,Politics,2026-08-23,Gujarati,2025
+50043,Local News,2025-06-14,English,2059
+50044,Local News,2025-11-21,Gujarati,2072
+50045,business,2025-09-17,Gujarati,2067
+50046,Politics,2026-04-08,Gujarati,2064
+50047,Local News,2026-02-20,Gujarati,2027
+50048,Education,2025-12-26,Gujarati,2024
+50049,Business,2025-12-17,Gujarati,2067
+50050,Politics,2026-08-07,Gujarati,2030
+50051,Local News,2026-02-11,Gujarati,2017
+50052,Politics,2025-12-22,Gujarati,2064
+50053,Local News,2026-09-13,Gujarati,2036
+50054,Sports,2025-03-07,Gujarati,2007
+50055,Politics,2026-08-06,Gujarati,2068
+50056,Politics,2025-05-19,Gujarati,2023
+50057,Technology,2025-08-20,Gujarati,2024
+50058,Technology,2025-01-10,Gujarati,2040
+50059,Politics,2026-02-04,Gujarati,2021
+50060,Entertainment,2026-08-05,Gujarati,2063
+50061,Politics,2025-09-24,Gujarati,2052
+50062,Education,2026-04-09,English,2043
+50063,Technology,2025-10-02,Gujarati,2016
+50064,Business,2026-06-15,Gujarati,2037
+50065,Business,2026-11-30,Gujarati,2021
+50066,Local News,2026-05-15,Gujarati,2073
+50067,Local News,2025-08-26,Gujarati,2060
+50068,Sports,2026-07-31,Gujarati,2009
+50069,Politics,2025-01-27,Gujarati,2040
+50070,Entertainment,2026-11-21,English,2059
+50071,Sports,2026-08-10,English,2040
+50072,Politics,2026-04-02,Gujarati,2010
+50073,Business,2026-03-10,Gujarati,2011
+50074,Education,2025-06-26,Gujarati,2055
+50075,Business,2025-10-29,Gujarati,2040
+50076,Sports,2025-03-12,Gujarati,2041
+50077,Technology,2025-08-25,English,2021
+50078,Politics,2026-02-17,Gujarati,2020
+50079,Business,2025-09-11,Gujarati,2031
+50080,Sports,2026-06-23,Gujarati,2041
+50081,Local News,2026-08-20,Gujarati,2036
+50082,Lifestyle,2026-01-28,English,2066
+50083,Sports,2025-08-27,Gujarati,2015
+50084,Local News,2025-08-01,Gujarati,2036
+50085,Politics,2026-01-18,Gujarati,2018
+50086,Lifestyle,2026-05-19,Gujarati,2001
+50087,Technology,2025-03-30,English,2032
+50088,Politics,2025-11-10,Gujarati,2005
+50089,Business,2025-11-04,Gujarati,2028
+50090,Politics,2025-07-20,Gujarati,2048
+50091,Entertainment,2025-06-16,Gujarati,2029
+50092,Sports,2026-08-11,English,2051
+50093,Politics,2025-10-30,English,2023
+50094,Business,2026-02-07,Gujarati,2031
+50095,Lifestyle,2025-01-27,English,2066
+50096,Local News,2025-07-18,Gujarati,2019
+50097,Politics,2025-06-06,Gujarati,2038
+50098,Lifestyle,2025-08-18,Gujarati,2054
+50099,Politics,2026-08-12,Gujarati,2028
+50100,Sports,2026-02-04,Gujarati,2023
+50101,Business,2026-09-23,Gujarati,2053
+50102,Local News,2025-10-23,Gujarati,2006
+50103,Politics,2026-06-23,Gujarati,2020
+50104,Politics,2025-04-23,Gujarati,2031
+50105,Politics,2026-07-24,Gujarati,2017
+50106,Sports,2026-03-03,Gujarati,2041
+50107,Technology,2025-01-28,Gujarati,2047
+50108,Politics,2026-04-27,Gujarati,2073
+50109,Entertainment,2025-12-02,English,2046
+50110,Sports,2025-01-01,Gujarati,2045
+50111,Politics,2026-08-16,Gujarati,2055
+50112,Business,2026-01-11,Gujarati,2016
+50113,Local News,2026-03-01,Gujarati,2036
+50114,Business,2026-02-08,English,2063
+50115,Local News,2025-03-05,Gujarati,2014
+50116,Entertainment,2025-08-21,Gujarati,2022
+50117,Lifestyle,2026-05-06,Gujarati,2017
+50118,Local News,2025-08-25,Gujarati,2072
+50119,Lifestyle,2026-09-13,English,2027
+50120,Local News,2025-08-11,Gujarati,2025
+50121,Politics,2025-11-18,Gujarati,2062
+50122,Local News,2025-11-08,Gujarati,2069
+50123,Education,2025-01-14,Gujarati,2001
+50124,Entertainment,2026-07-22,Gujarati,2066
+50125,Lifestyle,2025-04-05,Gujarati,2054
+50126,Entertainment,2025-11-24,Gujarati,2065
+50127,Sports,2026-09-27,English,2007
+50128,Technology,2026-11-26,Gujarati,2003
+50129,Lifestyle,2025-06-10,Gujarati,2026
+50130,Education,2025-09-20,Gujarati,2064
+50131,Business,2026-01-31,Gujarati,2038
+50132,Education,2026-05-04,Gujarati,2055
+50133,Politics,2025-06-24,Gujarati,2019
+50134,Lifestyle,2026-01-19,Gujarati,2026
+50135,Lifestyle,2026-08-07,Gujarati,2066
+50136,Entertainment,2026-06-17,Gujarati,2037
+50137,Local News,2026-07-29,Gujarati,2059
+50138,Politics,2026-09-13,Gujarati,2048
+50139,Lifestyle,2026-08-26,Gujarati,2014
+50140,Technology,2025-12-24,Gujarati,2071
+50141,Education,2026-11-12,Gujarati,2071
+50142,Lifestyle,2025-12-12,Gujarati,2059
+50143,Sports,2026-05-11,Gujarati,2036
+50144,Technology,2026-10-21,Gujarati,2033
+50145,Politics,2025-01-31,Gujarati,2023
+50146,Local News,2026-10-15,Gujarati,2049
+50147,Sports,2026-07-29,Gujarati,2024
+50148,Local News,2026-11-28,Gujarati,2014
+50149,Sports,2026-06-25,Gujarati,2005
+50150,Education,2025-04-20,Gujarati,2032
+50151,Politics,2025-07-31,Gujarati,2062
+50152,Entertainment,2025-01-03,Gujarati,2060
+50153,Politics,2026-03-01,English,2064
+50154,Technology,2025-11-02,Gujarati,2046
+50155,Local News,2025-11-28,Gujarati,2066
+50156,Education,2026-05-28,English,2059
+50157,Business,2026-07-28,Gujarati,2061
+50158,Local News,2025-02-20,Gujarati,2039
+50159,Local News,2026-10-03,English,2007
+50160,Politics,2025-09-19,Gujarati,2029
+50161,Local News,2026-06-10,Gujarati,2064
+50162,Local News,2026-02-11,Gujarati,2056
+50163,Politics,2025-11-07,Gujarati,2001
+50164,Education,2025-05-29,Gujarati,2008
+50165,Local News,2025-05-13,Gujarati,2050
+50166,Local News,2026-05-27,Gujarati,2074
+50167,Local News,2025-08-13,Gujarati,2055
+50168,Sports,2025-06-10,English,2072
+50169,Sports,2025-01-05,Gujarati,2005
+50170,Entertainment,2026-08-11,English,2067
+50171,Business,2025-10-04,Gujarati,2010
+50172,Sports,2025-09-01,Gujarati,2067
+50173,Local News,2025-09-17,Gujarati,2074
+50174,Local News,2026-02-23,Gujarati,2039
+50175,Entertainment,2025-12-03,Gujarati,2040
+50176,Local News,2026-01-16,Gujarati,2038
+50177,Technology,2025-07-14,Gujarati,2042
+50178,Business,2025-07-27,Gujarati,2062
+50179,Entertainment,2026-08-27,Gujarati,2022
+50180,Sports,2025-11-03,English,2022
+50181,Lifestyle,2026-11-12,English,2073
+50182,Sports,2026-08-15,Gujarati,2064
+50183,Sports,2026-05-13,Gujarati,2041
+50184,Technology,2026-01-19,Gujarati,2016
+50185,Business,2026-08-09,Gujarati,2072
+50186,Sports,2025-02-08,English,2066
+50187,Local News,2025-12-15,Gujarati,2025
+50188,Local News,2026-05-14,Gujarati,2041
+50189,Education,2025-03-17,Gujarati,2032
+50190,Local News,2025-05-08,Gujarati,2064
+50191,Politics,2025-02-15,English,2052
+50192,Politics,2025-12-06,Gujarati,2037
+50193,Lifestyle,2026-01-14,Gujarati,2073
+50194,Business,2025-11-24,Gujarati,2046
+50195,Sports,2025-02-08,Gujarati,2037
+50196,Lifestyle,2025-12-07,Gujarati,2070
+50197,Local News,2026-09-13,Gujarati,2034
+50198,Education,2025-01-22,Gujarati,2032
+50199,Entertainment,2026-06-27,Gujarati,2030
+50200,Sports,2025-07-10,English,2017
+50201,Education,2025-02-22,Gujarati,2021
+50202,Lifestyle,2025-02-05,Gujarati,2007
+50203,Local News,2025-01-09,Gujarati,2055
+50204,Politics,2025-10-18,English,2045
+50205,Education,2025-12-15,Gujarati,2070
+50206,Sports,2026-03-11,English,2046
+50207,Business,2025-02-26,Gujarati,2007
+50208,Local News,2026-04-03,Gujarati,2047
+50209,Technology,2026-06-02,Gujarati,2014
+50210,Entertainment,2025-02-15,Gujarati,2003
+50211,Lifestyle,2026-04-17,Gujarati,2050
+50212,Sports,2025-03-25,Gujarati,2003
+50213,Lifestyle,2025-11-04,English,2031
+50214,Sports,2026-04-08,English,2068
+50215,business,2026-09-01,Gujarati,2020
+50216,Entertainment,2026-01-07,Gujarati,2053
+50217,Sports,2025-11-01,Gujarati,2029
+50218,Business,2026-08-06,Gujarati,2009
+50219,Local News,2025-06-01,Gujarati,2015
+50220,Local News,2025-05-24,Gujarati,2006
+50221,Entertainment,2025-11-23,English,2012
+50222,Politics,2025-03-26,Gujarati,2013
+50223,Entertainment,2025-01-16,English,2067
+50224,Local News,2025-09-11,Gujarati,2061
+50225,Local News,2025-04-17,Gujarati,2027
+50226,Entertainment,2026-03-22,Gujarati,2055
+50227,Local News,2026-01-19,Gujarati,2016
+50228,Lifestyle,2025-12-06,Gujarati,2048
+50229,Lifestyle,2025-12-13,Gujarati,2016
+50230,Sports,2025-03-10,Gujarati,2049
+50231,Sports,2025-10-09,Gujarati,2027
+50232,Politics,2025-02-19,Gujarati,2065
+50233,Education,2025-09-06,Gujarati,2063
+50234,Politics,2026-04-19,Gujarati,2026
+50235,Lifestyle,2026-11-21,Gujarati,2004
+50236,Lifestyle,2025-07-27,Gujarati,2025
+50237,Politics,2025-07-04,Gujarati,2022
+50238,Entertainment,2026-04-13,Gujarati,2032
+50239,Sports,2026-10-04,Gujarati,2044
+50240,Business,2025-07-26,Gujarati,2075
+50241,Politics,2026-08-09,Gujarati,2005
+50242,Entertainment,2025-08-09,Gujarati,2042
+50243,Politics,2026-03-23,Gujarati,2013
+50244,Technology,2025-05-27,Gujarati,2042
+50245,Sports,2025-07-03,Gujarati,2048
+50246,Entertainment,2026-11-19,Gujarati,2061
+50247,Lifestyle,2025-09-29,Gujarati,2042
+50248,Education,2025-01-12,Gujarati,2014
+50249,Business,2026-06-24,Gujarati,2069
+50250,Sports,2025-03-30,Gujarati,2031
+50251,Sports,2025-03-19,Gujarati,2036
+50252,Local News,2026-08-08,English,2049
+50253,Lifestyle,2025-09-01,Gujarati,2020
+50254,Local News,2025-04-07,Gujarati,2075
+50255,Sports,2026-11-14,Gujarati,2004
+50256,Education,2025-07-16,Gujarati,2012
+50257,Local News,2026-03-19,Gujarati,2075
+50258,Technology,2025-07-03,Gujarati,2034
+50259,Local News,2026-02-11,Gujarati,2067
+50260,Politics,2026-05-03,Gujarati,2068
+50261,Business,2026-06-14,Gujarati,2075
+50262,Sports,2025-10-15,Gujarati,2055
+50263,Lifestyle,2026-03-07,Gujarati,2052
+50264,Sports,2026-08-11,Gujarati,2047
+50265,Politics,2026-08-11,Gujarati,2052
+50266,Local News,2026-06-07,Gujarati,2020
+50267,Local News,2025-10-07,Gujarati,2062
+50268,Business,2026-01-07,Gujarati,2015
+50269,Local News,2026-11-08,Gujarati,2036
+50270,business,2025-06-24,Gujarati,2029
+50271,Lifestyle,2026-04-30,English,2058
+50272,Sports,2026-07-08,Gujarati,2020
+50273,Entertainment,2025-12-03,Gujarati,2016
+50274,Local News,2026-08-29,Gujarati,2061
+50275,Education,2025-10-27,Gujarati,2037
+50276,Local News,2026-08-08,Gujarati,2055
+50277,Business,2026-03-27,Gujarati,2066
+50278,Local News,2025-02-06,Gujarati,2063
+50279,Politics,2026-07-30,Gujarati,2030
+50280,Local News,2026-05-03,Gujarati,2013
+50281,Local News,2025-06-05,Gujarati,2073
+50282,Technology,2026-05-08,Gujarati,2024
+50283,Local News,2025-12-24,Gujarati,2058
+50284,Lifestyle,2026-10-22,Gujarati,2058
+50285,Sports,2025-08-01,Gujarati,2034
+50286,Local News,2025-07-04,Gujarati,2013
+50287,Local News,2025-02-10,Gujarati,2036
+50288,Local News,2026-07-04,Gujarati,2011
+50289,Technology,2026-11-20,Gujarati,2027
+50290,Politics,2026-04-27,Gujarati,2029
+50291,Technology,2025-09-16,Gujarati,2039
+50292,Politics,2026-09-07,Gujarati,2014
+50293,Local News,2025-06-27,English,2064
+50294,Politics,2026-04-30,Gujarati,2006
+50295,Entertainment,2026-02-22,Gujarati,2074
+50296,Sports,2026-08-19,Gujarati,2024
+50297,Lifestyle,2026-11-11,Gujarati,2037
+50298,Local News,2025-09-09,Gujarati,2066
+50299,Politics,2025-03-08,Gujarati,2050
+50300,Education,2025-04-21,Gujarati,2005
+50301,Business,2026-06-01,Gujarati,2046
+50302,Education,2025-09-11,Gujarati,2043
+50303,Sports,2025-04-08,Gujarati,2070
+50304,Education,2026-07-24,Gujarati,2043
+50305,Politics,2026-03-30,Gujarati,2075
+50306,Lifestyle,2025-04-03,Gujarati,2040
+50307,Politics,2026-05-14,English,2015
+50308,Education,2026-03-22,English,2038
+50309,Local News,2026-11-20,Gujarati,2069
+50310,Education,2026-11-22,English,2002
+50311,Technology,2026-11-13,Gujarati,2030
+50312,Technology,2026-09-18,Gujarati,2004
+50313,sports,2026-07-09,Gujarati,2064
+50314,Sports,2026-04-15,Gujarati,2039
+50315,Technology,2026-01-16,Gujarati,2054
+50316,Business,2026-07-09,Gujarati,2073
+50317,Business,2026-11-07,Gujarati,2063
+50318,Local News,2025-03-23,Gujarati,2031
+50319,Sports,2025-04-06,Gujarati,2071
+50320,Local News,2025-12-15,Gujarati,2036
+50321,Entertainment,2025-07-25,Gujarati,2074
+50322,Local News,2026-01-07,English,2074
+50323,Sports,2025-08-06,Gujarati,2017
+50324,Technology,2026-07-02,Gujarati,2059
+50325,Business,2026-09-20,Gujarati,2053
+50326,Technology,2025-07-17,English,2058
+50327,Local News,2026-06-24,Gujarati,2013
+50328,Sports,2025-03-16,Gujarati,2038
+50329,Sports,2026-07-11,Gujarati,2012
+50330,Sports,2026-05-03,Gujarati,2068
+50331,Entertainment,2026-05-12,Gujarati,2066
+50332,Politics,2025-12-11,Gujarati,2044
+50333,Sports,2025-03-16,Gujarati,2010
+50334,Politics,2026-08-12,Gujarati,2050
+50335,Business,2025-03-18,English,2033
+50336,Technology,2025-12-03,Gujarati,2060
+50337,Politics,2025-05-02,English,2008
+50338,Sports,2026-08-15,Gujarati,2031
+50339,Sports,2026-02-06,Gujarati,2028
+50340,Entertainment,2025-12-21,Gujarati,2072
+50341,Politics,2025-08-10,Gujarati,2023
+50342,Sports,2026-07-02,Gujarati,2075
+50343,Education,2025-05-27,Gujarati,2070
+50344,Business,2026-05-19,Gujarati,2045
+50345,Education,2026-11-09,Gujarati,2014
+50346,Local News,2025-07-05,Gujarati,2017
+50347,Lifestyle,2026-04-25,Gujarati,2002
+50348,Politics,2025-08-05,Gujarati,2059
+50349,Politics,2026-10-12,Gujarati,2055
+50350,Sports,2026-09-21,Gujarati,2025
+50351,Sports,2025-08-08,Gujarati,2055
+50352,Entertainment,2025-06-11,English,2044
+50353,Local News,2025-02-27,Gujarati,2062
+50354,Local News,2026-05-03,English,2007
+50355,Education,2026-10-05,Gujarati,2015
+50356,Local News,2025-04-12,Gujarati,2061
+50357,Entertainment,2026-07-25,Gujarati,2028
+50358,Entertainment,2026-06-12,Gujarati,2072
+50359,Politics,2025-11-26,Gujarati,2067
+50360,Entertainment,2025-06-06,Gujarati,2008
+50361,Technology,2026-04-02,English,2031
+50362,Education,2026-02-20,Gujarati,2055
+50363,Politics,2026-07-22,Gujarati,2011
+50364,Business,2026-01-30,Gujarati,2065
+50365,Lifestyle,2025-02-04,Gujarati,2008
+50366,Business,2025-05-23,Gujarati,2009
+50367,Local News,2025-09-24,Gujarati,2041
+50368,Local News,2025-12-10,Gujarati,2019
+50369,Entertainment,2025-09-02,Gujarati,2048
+50370,Education,2026-09-07,Gujarati,2030
+50371,Lifestyle,2025-07-16,Gujarati,2021
+50372,Lifestyle,2026-04-21,Gujarati,2063
+50373,Local News,2025-09-10,English,2012
+50374,Business,2026-11-25,Gujarati,2038
+50375,Politics,2026-10-03,Gujarati,2013
+50376,Politics,2026-07-03,English,2011
+50377,Politics,2026-06-19,Gujarati,2016
+50378,Lifestyle,2026-03-26,Gujarati,2020
+50379,Politics,2026-02-15,Gujarati,2031
+50380,Sports,2026-01-29,Gujarati,2036
+50381,Sports,2025-01-19,Gujarati,2011
+50382,Local News,2026-10-18,Gujarati,2003
+50383,Business,2026-11-18,Gujarati,2008
+50384,Politics,2026-01-04,Gujarati,2048
+50385,Local News,2026-09-01,Gujarati,2074
+50386,Sports,2025-10-09,Gujarati,2002
+50387,Education,2025-03-20,Gujarati,2003
+50388,Entertainment,2026-08-07,Gujarati,2059
+50389,Technology,2025-12-23,Gujarati,2055
+50390,Local News,2026-10-20,Gujarati,2056
+50391,Politics,2025-05-30,Gujarati,2013
+50392,Sports,2025-12-01,Gujarati,2065
+50393,lifestyle,2026-04-12,Gujarati,2047
+50394,Local News,2025-04-06,Gujarati,2012
+50395,Politics,2026-11-28,Gujarati,2009
+50396,Lifestyle,2026-03-02,Gujarati,2046
+50397,Lifestyle,2025-05-01,Gujarati,2059
+50398,Politics,2026-06-02,Gujarati,2059
+50399,Education,2026-09-07,Gujarati,2045
+50400,Sports,2025-09-19,English,2039
+50401,Sports,2026-03-03,Gujarati,2053
+50402,Sports,2026-06-07,Gujarati,2010
+50403,Lifestyle,2025-04-12,Gujarati,2028
+50404,Local News,2026-01-07,Gujarati,2008
+50405,Education,2026-01-26,Gujarati,2063
+50406,Politics,2025-07-30,Gujarati,2046
+50407,Business,2025-07-29,Gujarati,2059
+50408,Entertainment,2026-03-17,Gujarati,2038
+50409,Education,2026-06-10,Gujarati,2070
+50410,Lifestyle,2025-09-29,Gujarati,2070
+50411,Education,2025-04-13,Gujarati,2047
+50412,Education,2026-07-04,Gujarati,2063
+50413,Local News,2025-05-02,Gujarati,2050
+50414,Lifestyle,2025-01-03,Gujarati,2055
+50415,Sports,2025-08-14,Gujarati,2019
+50416,Sports,2026-07-26,Gujarati,2074
+50417,Sports,2026-06-13,Gujarati,2014
+50418,local news,2025-08-03,Gujarati,2053
+50419,Business,2025-12-30,Gujarati,2046
+50420,Local News,2026-11-02,Gujarati,2007
+50421,Local News,2026-05-18,Gujarati,2059
+50422,Lifestyle,2026-06-15,English,2006
+50423,Lifestyle,2025-03-03,Gujarati,2039
+50424,Sports,2025-06-18,Gujarati,2062
+50425,Lifestyle,2025-03-14,Gujarati,2010
+50426,Sports,2026-11-16,English,2028
+50427,Local News,2025-08-28,Gujarati,2039
+50428,Lifestyle,2025-12-16,Gujarati,2070
+50429,Entertainment,2026-01-21,Gujarati,2029
+50430,Education,2026-01-01,Gujarati,2009
+50431,Sports,2025-02-06,Gujarati,2010
+50432,Sports,2026-09-28,Gujarati,2015
+50433,Politics,2025-09-23,English,2065
+50434,Lifestyle,2026-10-04,English,2058
+50435,Local News,2026-06-19,Gujarati,2032
+50436,Sports,2026-05-03,Gujarati,2064
+50437,Politics,2026-05-07,Gujarati,2069
+50438,Entertainment,2026-11-15,Gujarati,2066
+50439,Local News,2025-08-01,Gujarati,2001
+50440,Education,2025-08-18,Gujarati,2008
+50441,Sports,2026-04-14,Gujarati,2055
+50442,Politics,2025-06-12,Gujarati,2029
+50443,Politics,2026-07-16,Gujarati,2012
+50444,Local News,2025-01-21,Gujarati,2049
+50445,Entertainment,2026-09-20,Gujarati,2027
+50446,Education,2025-08-31,Gujarati,2069
+50447,Local News,2025-01-04,Gujarati,2044
+50448,Business,2026-02-26,Gujarati,2018
+50449,Local News,2025-07-12,Gujarati,2071
+50450,Technology,2025-08-02,Gujarati,2046
+50451,Lifestyle,2025-12-03,Gujarati,2023
+50452,Education,2026-02-10,Gujarati,2011
+50453,Politics,2025-04-06,English,2042
+50454,Sports,2025-02-03,Gujarati,2057
+50455,Lifestyle,2025-11-19,Gujarati,2063
+50456,Local News,2025-09-05,Gujarati,2010
+50457,Entertainment,2026-02-11,English,2033
+50458,Lifestyle,2026-06-07,Gujarati,2075
+50459,Education,2026-03-06,Gujarati,2050
+50460,Business,2025-03-14,Gujarati,2007
+50461,Sports,2026-11-28,English,2069
+50462,Lifestyle,2026-05-15,Gujarati,2052
+50463,Local News,2025-02-04,Gujarati,2035
+50464,Lifestyle,2026-06-18,English,2059
+50465,Sports,2026-09-08,Gujarati,2049
+50466,Education,2026-02-02,Gujarati,2020
+50467,Lifestyle,2026-08-05,English,2060
+50468,Business,2026-09-12,Gujarati,2020
+50469,Local News,2026-11-05,Gujarati,2018
+50470,Politics,2026-10-30,English,2045
+50471,Education,2025-05-16,Gujarati,2002
+50472,Business,2025-01-25,Gujarati,2048
+50473,Local News,2026-04-01,Gujarati,2042
+50474,Technology,2026-04-20,Gujarati,2055
+50475,Lifestyle,2026-02-02,Gujarati,2012
+50476,Technology,2025-06-15,Gujarati,2044
+50477,Business,2026-10-26,Gujarati,2034
+50478,Lifestyle,2025-10-13,Gujarati,2014
+50479,Technology,2026-06-03,Gujarati,2034
+50480,Politics,2026-03-12,Gujarati,2070
+50481,Lifestyle,2026-09-19,Gujarati,2062
+50482,Business,2026-05-13,Gujarati,2013
+50483,Lifestyle,2026-03-20,Gujarati,2064
+50484,Education,2026-08-11,Gujarati,2043
+50485,Entertainment,2025-02-07,Gujarati,2004
+50486,Local News,2026-05-09,Gujarati,2070
+50487,Politics,2026-02-14,Gujarati,2040
+50488,Local News,2026-06-28,English,2069
+50489,Entertainment,2025-06-06,Gujarati,2008
+50490,Technology,2026-02-23,Gujarati,2013
+50491,Politics,2025-07-18,Gujarati,2068
+50492,Local News,2025-03-23,Gujarati,2018
+50493,Entertainment,2026-02-07,Gujarati,2042
+50494,Local News,2025-01-15,Gujarati,2046
+50495,Politics,2025-03-07,Gujarati,2072
+50496,Politics,2026-01-06,Gujarati,2026
+50497,Entertainment,2026-09-21,Gujarati,2057
+50498,Business,2026-05-16,Gujarati,2055
+50499,Technology,2025-01-11,Gujarati,2053
+50500,Local News,2025-03-18,Gujarati,2040
+50501,Politics,2025-10-29,Gujarati,2006
+50502,Education,2025-10-28,English,2020
+50503,Lifestyle,2025-01-28,Gujarati,2043
+50504,Local News,2025-06-29,Gujarati,2031
+50505,Technology,2025-03-30,Gujarati,2014
+50506,Education,2026-02-01,Gujarati,2052
+50507,Lifestyle,2026-04-06,Gujarati,2035
+50508,Sports,2025-09-30,Gujarati,2059
+50509,Politics,2026-02-04,Gujarati,2042
+50510,Politics,2025-05-21,English,2028
+50511,Education,2026-08-19,Gujarati,2009
+50512,Technology,2025-01-04,Gujarati,2008
+50513,Sports,2025-12-19,Gujarati,2039
+50514,Politics,2025-08-13,Gujarati,2027
+50515,Politics,2025-11-12,Gujarati,2054
+50516,Business,2025-12-27,English,2048
+50517,Lifestyle,2026-03-28,Gujarati,2022
+50518,Local News,2026-10-12,Gujarati,2057
+50519,Entertainment,2026-01-28,Gujarati,2043
+50520,Business,2025-06-09,Gujarati,2066
+50521,Technology,2026-01-02,Gujarati,2072
+50522,Technology,2025-12-25,Gujarati,2073
+50523,Local News,2026-08-28,Gujarati,2010
+50524,Entertainment,2026-01-31,Gujarati,2040
+50525,Technology,2026-08-30,Gujarati,2003
+50526,Lifestyle,2026-03-30,Gujarati,2067
+50527,Business,2026-02-04,Gujarati,2053
+50528,Politics,2025-08-18,Gujarati,2020
+50529,Business,2025-06-28,Gujarati,2046
+50530,Entertainment,2025-03-11,Gujarati,2042
+50531,Local News,2026-01-19,Gujarati,2041
+50532,Lifestyle,2026-10-07,Gujarati,2041
+50533,Local News,2025-01-09,Gujarati,2074
+50534,Lifestyle,2026-10-28,Gujarati,2058
+50535,Sports,2026-08-24,Gujarati,2031
+50536,Politics,2025-11-03,Gujarati,2058
+50537,Business,2025-08-08,Gujarati,2011
+50538,Business,2026-02-10,Gujarati,2022
+50539,Technology,2026-08-21,Gujarati,2009
+50540,Business,2025-01-21,Gujarati,2067
+50541,Politics,2025-11-11,Gujarati,2002
+50542,Lifestyle,2025-02-03,Gujarati,2067
+50543,Business,2026-03-27,Gujarati,2063
+50544,Local News,2025-02-23,Gujarati,2072
+50545,Technology,2025-08-10,Gujarati,2058
+50546,Politics,2026-06-01,Gujarati,2035
+50547,Politics,2026-06-10,Gujarati,2061
+50548,business,2025-06-08,English,2075
+50549,Business,2025-12-25,English,2067
+50550,Sports,2025-05-09,Gujarati,2059
+50551,Lifestyle,2026-02-18,English,2058
+50552,Local News,2025-01-06,Gujarati,2049
+50553,Lifestyle,2026-07-23,Gujarati,2067
+50554,Politics,2025-01-17,English,2033
+50555,Politics,2026-03-02,Gujarati,2038
+50556,Local News,2025-10-11,Gujarati,2064
+50557,Politics,2025-06-06,Gujarati,2020
+50558,Sports,2026-01-14,Gujarati,2058
+50559,Technology,2025-04-10,English,2009
+50560,Education,2026-02-09,Gujarati,2044
+50561,Education,2026-03-27,Gujarati,2003
+50562,Politics,2025-11-17,Gujarati,2075
+50563,Technology,2025-09-10,Gujarati,2064
+50564,Local News,2025-11-18,Gujarati,2019
+50565,Education,2026-10-31,English,2012
+50566,Entertainment,2026-06-11,Gujarati,2049
+50567,Politics,2025-01-05,English,2068
+50568,Sports,2025-07-22,Gujarati,2025
+50569,Lifestyle,2025-01-18,Gujarati,2073
+50570,Local News,2025-06-16,Gujarati,2035
+50571,Entertainment,2026-06-29,Gujarati,2034
+50572,Lifestyle,2026-08-21,Gujarati,2026
+50573,Local News,2025-11-16,Gujarati,2021
+50574,Local News,2026-04-27,Gujarati,2026
+50575,Sports,2025-09-17,English,2013
+50576,Education,2025-11-30,Gujarati,2029
+50577,Sports,2026-08-03,Gujarati,2022
+50578,Sports,2025-07-12,Gujarati,2005
+50579,Local News,2025-08-11,Gujarati,2028
+50580,Lifestyle,2025-04-06,Gujarati,2003
+50581,Technology,2025-06-02,Gujarati,2014
+50582,Business,2025-01-27,Gujarati,2055
+50583,Lifestyle,2026-07-25,Gujarati,2002
+50584,Entertainment,2026-08-19,Gujarati,2024
+50585,Lifestyle,2025-10-22,Gujarati,2052
+50586,Politics,2026-02-19,Gujarati,2002
+50587,Local News,2025-06-23,Gujarati,2056
+50588,Technology,2025-02-02,Gujarati,2007
+50589,Sports,2025-12-27,Gujarati,2005
+50590,Local News,2025-04-21,Gujarati,2015
+50591,Education,2026-08-16,Gujarati,2065
+50592,Entertainment,2025-07-15,Gujarati,2004
+50593,Local News,2026-05-31,English,2008
+50594,Local News,2025-07-03,Gujarati,2071
+50595,Sports,2025-03-30,Gujarati,2046
+50596,Politics,2026-01-19,English,2043
+50597,Local News,2025-05-09,Gujarati,2004
+50598,Business,2025-10-07,English,2030
+50599,Education,2025-07-25,Gujarati,2044
+50600,Sports,2026-09-09,Gujarati,2040
+50601,Local News,2025-12-18,Gujarati,2040
+50602,Entertainment,2026-05-18,Gujarati,2009
+50603,Politics,2026-02-16,Gujarati,2075
+50604,Local News,2026-09-29,Gujarati,2053
+50605,Local News,2025-11-04,Gujarati,2019
+50606,Entertainment,2026-08-27,Gujarati,2073
+50607,Politics,2026-09-20,Gujarati,2023
+50608,Sports,2026-10-07,English,2010
+50609,Business,2026-05-02,Gujarati,2067
+50610,Technology,2026-11-17,Gujarati,2012
+50611,Entertainment,2026-06-05,Gujarati,2005
+50612,Lifestyle,2025-08-06,Gujarati,2048
+50613,Entertainment,2025-04-20,English,2020
+50614,Local News,2025-05-27,Gujarati,2012
+50615,Local News,2026-02-06,Gujarati,2008
+50616,Politics,2025-04-26,Gujarati,2010
+50617,Local News,2025-06-16,Gujarati,2073
+50618,Politics,2026-03-16,Gujarati,2051
+50619,Local News,2025-08-21,English,2064
+50620,Entertainment,2026-04-21,Gujarati,2047
+50621,Entertainment,2026-11-29,Gujarati,2041
+50622,Local News,2025-03-03,Gujarati,2017
+50623,Sports,2026-03-25,Gujarati,2073
+50624,Local News,2026-07-28,Gujarati,2062
+50625,Sports,2025-04-09,Gujarati,2040
+50626,Sports,2026-07-02,Gujarati,2008
+50627,Local News,2025-12-21,English,2058
+50628,Local News,2026-03-16,Gujarati,2025
+50629,Lifestyle,2025-02-06,Gujarati,2016
+50630,business,2025-11-01,Gujarati,2056
+50631,Business,2025-09-14,Gujarati,2063
+50632,Politics,2025-04-18,Gujarati,2047
+50633,Local News,2026-06-18,Gujarati,2006
+50634,Local News,2025-12-20,Gujarati,2046
+50635,Lifestyle,2026-09-06,Gujarati,2069
+50636,Politics,2025-04-22,English,2052
+50637,Local News,2026-05-26,English,2020
+50638,Lifestyle,2026-02-27,Gujarati,2049
+50639,Sports,2026-04-01,Gujarati,2019
+50640,Local News,2025-08-05,Gujarati,2066
+50641,Entertainment,2026-04-28,Gujarati,2064
+50642,Sports,2025-06-22,Gujarati,2043
+50643,Lifestyle,2026-06-17,Gujarati,2011
+50644,Politics,2025-11-05,Gujarati,2031
+50645,Education,2025-12-02,English,2010
+50646,Local News,2026-02-10,English,2058
+50647,Education,2025-02-28,Gujarati,2052
+50648,Technology,2025-09-14,English,2020
+50649,Technology,2025-05-23,Gujarati,2065
+50650,Technology,2026-11-05,Gujarati,2057
+50651,Entertainment,2025-10-22,Gujarati,2071
+50652,Politics,2025-01-05,Gujarati,2021
+50653,Politics,2025-01-19,Gujarati,2014
+50654,Local News,2026-10-01,Gujarati,2037
+50655,Sports,2025-04-20,Gujarati,2020
+50656,Local News,2025-01-01,English,2056
+50657,Education,2025-05-29,Gujarati,2032
+50658,Entertainment,2025-06-01,Gujarati,2048
+50659,Lifestyle,2025-02-25,Gujarati,2013
+50660,Sports,2026-11-28,Gujarati,2007
+50661,Education,2025-02-11,Gujarati,2071
+50662,Education,2026-05-24,Gujarati,2034
+50663,Lifestyle,2026-08-09,Gujarati,2011
+50664,Education,2026-03-27,English,2061
+50665,Local News,2025-04-03,Gujarati,2010
+50666,Politics,2026-05-23,Gujarati,2075
+50667,Lifestyle,2025-08-19,Gujarati,2029
+50668,Entertainment,2025-10-13,English,2036
+50669,Education,2025-06-25,Gujarati,2020
+50670,Education,2026-07-03,English,2007
+50671,Education,2026-02-10,Gujarati,2031
+50672,Education,2025-04-19,Gujarati,2028
+50673,Lifestyle,2025-10-12,Gujarati,2034
+50674,Lifestyle,2026-07-09,Gujarati,2037
+50675,local news,2026-10-18,Gujarati,2048
+50676,politics,2026-10-19,Gujarati,2006
+50677,Politics,2025-04-05,Gujarati,2028
+50678,Sports,2026-08-23,Gujarati,2065
+50679,Technology,2026-01-31,Gujarati,2072
+50680,Technology,2026-06-02,Gujarati,2041
+50681,Sports,2025-09-27,Gujarati,2028
+50682,Local News,2026-04-01,Gujarati,2032
+50683,Sports,2025-06-30,Gujarati,2059
+50684,Technology,2025-12-31,English,2030
+50685,Entertainment,2025-06-07,Gujarati,2071
+50686,Politics,2025-10-04,Gujarati,2003
+50687,Local News,2025-10-13,Gujarati,2046
+50688,Business,2026-08-29,Gujarati,2039
+50689,Business,2026-03-16,Gujarati,2034
+50690,Technology,2026-03-29,Gujarati,2036
+50691,Lifestyle,2025-07-18,English,2012
+50692,Politics,2025-10-31,Gujarati,2026
+50693,Local News,2025-11-27,Gujarati,2027
+50694,Local News,2026-07-03,Gujarati,2050
+50695,Local News,2025-05-10,Gujarati,2045
+50696,Sports,2025-02-07,Gujarati,2031
+50697,Politics,2025-12-20,Gujarati,2039
+50698,Politics,2026-07-23,Gujarati,2043
+50699,Technology,2026-05-28,Gujarati,2004
+50700,Politics,2026-07-21,Gujarati,2067
+50701,education,2025-10-03,Gujarati,2067
+50702,Local News,2025-06-09,Gujarati,2028
+50703,Local News,2026-04-07,Gujarati,2058
+50704,Politics,2025-01-27,Gujarati,2030
+50705,Politics,2026-09-18,Gujarati,2006
+50706,Local News,2026-05-14,Gujarati,2065
+50707,Technology,2025-12-19,English,2021
+50708,Lifestyle,2025-05-20,Gujarati,2027
+50709,Politics,2025-06-24,Gujarati,2044
+50710,Politics,2026-11-28,Gujarati,2033
+50711,Politics,2025-01-11,Gujarati,2020
+50712,Education,2025-01-07,Gujarati,2061
+50713,Local News,2025-08-31,Gujarati,2027
+50714,Local News,2025-06-10,Gujarati,2045
+50715,Technology,2026-04-19,Gujarati,2050
+50716,Technology,2025-01-30,Gujarati,2071
+50717,Entertainment,2026-07-04,Gujarati,2036
+50718,Politics,2026-07-02,Gujarati,2036
+50719,Local News,2025-06-10,English,2069
+50720,Local News,2026-02-09,Gujarati,2036
+50721,Entertainment,2026-04-15,Gujarati,2023
+50722,Education,2026-08-17,English,2004
+50723,Politics,2026-05-28,Gujarati,2025
+50724,Technology,2026-11-04,English,2015
+50725,Sports,2025-03-23,Gujarati,2023
+50726,Education,2026-03-03,Gujarati,2041
+50727,Politics,2026-06-25,English,2040
+50728,Local News,2025-06-11,Gujarati,2015
+50729,Politics,2025-06-02,Gujarati,2035
+50730,Entertainment,2025-03-06,Gujarati,2035
+50731,politics,2026-11-21,Gujarati,2004
+50732,Local News,2026-08-29,Gujarati,2022
+50733,Education,2025-03-26,Gujarati,2055
+50734,Education,2025-06-21,Gujarati,2002
+50735,Entertainment,2025-11-17,Gujarati,2023
+50736,Entertainment,2026-09-17,English,2036
+50737,Entertainment,2026-08-01,English,2013
+50738,Entertainment,2026-09-06,Gujarati,2049
+50739,Local News,2026-08-02,Gujarati,2054
+50740,Politics,2026-03-15,Gujarati,2026
+50741,Sports,2025-07-23,Gujarati,2018
+50742,Politics,2026-02-27,Gujarati,2059
+50743,Sports,2025-12-12,Gujarati,2017
+50744,Sports,2026-10-27,English,2011
+50745,Politics,2025-11-10,Gujarati,2003
+50746,Education,2026-06-13,Gujarati,2007
+50747,Entertainment,2025-05-02,English,2066
+50748,Business,2026-04-23,Gujarati,2071
+50749,Lifestyle,2025-11-14,Gujarati,2041
+50750,Local News,2025-11-01,Gujarati,2070
+50751,Local News,2026-06-12,English,2054
+50752,Local News,2025-12-05,Gujarati,2031
+50753,Business,2025-02-11,Gujarati,2054
+50754,Local News,2025-09-29,English,2032
+50755,Technology,2026-11-05,Gujarati,2073
+50756,Local News,2026-10-24,Gujarati,2064
+50757,Sports,2026-03-06,Gujarati,2064
+50758,Sports,2026-03-23,Gujarati,2040
+50759,Local News,2025-07-03,Gujarati,2039
+50760,Education,2026-06-30,Gujarati,2009
+50761,Entertainment,2026-02-23,Gujarati,2049
+50762,Education,2025-01-27,Gujarati,2009
+50763,Business,2026-10-26,Gujarati,2041
+50764,Sports,2026-08-19,Gujarati,2010
+50765,Sports,2025-02-27,Gujarati,2036
+50766,Entertainment,2025-10-19,Gujarati,2059
+50767,Local News,2026-06-04,Gujarati,2024
+50768,Sports,2026-05-31,English,2046
+50769,Politics,2025-04-27,English,2020
+50770,Entertainment,2025-01-28,Gujarati,2023
+50771,Politics,2026-11-20,English,2014
+50772,Lifestyle,2026-09-17,Gujarati,2013
+50773,Politics,2026-06-01,Gujarati,2028
+50774,Local News,2026-04-07,Gujarati,2010
+50775,Local News,2026-04-25,Gujarati,2067
+50776,Local News,2025-11-16,Gujarati,2056
+50777,Local News,2026-04-24,Gujarati,2017
+50778,Entertainment,2025-08-01,Gujarati,2067
+50779,Politics,2025-02-28,Gujarati,2028
+50780,Local News,2025-08-06,English,2040
+50781,Politics,2025-07-25,Gujarati,2053
+50782,Local News,2025-08-01,Gujarati,2058
+50783,Lifestyle,2025-11-26,Gujarati,2001
+50784,Local News,2025-04-02,Gujarati,2022
+50785,Education,2025-10-13,Gujarati,2026
+50786,Sports,2025-11-21,Gujarati,2044
+50787,Sports,2025-05-12,Gujarati,2066
+50788,Education,2025-11-13,Gujarati,2033
+50789,Politics,2026-04-17,Gujarati,2035
+50790,Technology,2025-10-15,Gujarati,2007
+50791,Sports,2025-01-02,Gujarati,2040
+50792,Local News,2026-05-07,Gujarati,2037
+50793,Lifestyle,2026-02-09,English,2048
+50794,Local News,2025-10-21,Gujarati,2064
+50795,Lifestyle,2025-01-16,Gujarati,2043
+50796,Lifestyle,2025-03-04,Gujarati,2004
+50797,Local News,2025-02-25,Gujarati,2062
+50798,Local News,2026-08-19,Gujarati,2036
+50799,Education,2025-08-04,Gujarati,2037
+50800,Local News,2025-10-25,English,2066
+50801,Education,2026-05-02,Gujarati,2045
+50802,Politics,2026-04-04,Gujarati,2060
+50803,Local News,2025-02-15,Gujarati,2067
+50804,Sports,2026-10-12,Gujarati,2038
+50805,Education,2025-07-05,Gujarati,2074
+50806,Education,2026-06-21,Gujarati,2013
+50807,Business,2026-08-05,Gujarati,2066
+50808,Local News,2026-01-12,Gujarati,2064
+50809,Sports,2025-04-24,Gujarati,2008
+50810,Local News,2026-01-16,Gujarati,2012
+50811,Local News,2025-06-20,English,2003
+50812,Local News,2026-08-17,Gujarati,2021
+50813,Business,2026-06-12,Gujarati,2075
+50814,Local News,2026-07-30,English,2010
+50815,Politics,2026-08-03,Gujarati,2003
+50816,Entertainment,2025-05-05,Gujarati,2035
+50817,Politics,2025-01-22,Gujarati,2027
+50818,Lifestyle,2026-03-14,Gujarati,2048
+50819,Local News,2026-03-06,Gujarati,2046
+50820,Politics,2026-08-29,English,2063
+50821,Technology,2026-03-22,Gujarati,2032
+50822,Business,2026-07-16,Gujarati,2035
+50823,Education,2025-09-01,Gujarati,2002
+50824,Sports,2025-03-29,Gujarati,2073
+50825,Local News,2025-01-27,Gujarati,2016
+50826,Entertainment,2025-11-01,Gujarati,2045
+50827,sports,2025-01-02,Gujarati,2067
+50828,Business,2025-12-29,Gujarati,2046
+50829,Local News,2025-10-08,Gujarati,2047
+50830,Local News,2025-06-30,Gujarati,2014
+50831,Politics,2026-02-18,Gujarati,2054
+50832,Education,2026-04-20,Gujarati,2015
+50833,Local News,2025-01-28,Gujarati,2052
+50834,Lifestyle,2025-11-29,Gujarati,2044
+50835,Local News,2026-10-19,Gujarati,2037
+50836,Sports,2025-07-27,Gujarati,2055
+50837,Local News,2026-06-30,Gujarati,2054
+50838,Entertainment,2025-08-24,Gujarati,2016
+50839,Education,2025-07-09,Gujarati,2029
+50840,Sports,2026-08-22,Gujarati,2037
+50841,Local News,2025-09-07,Gujarati,2012
+50842,Education,2026-08-29,Gujarati,2027
+50843,Local News,2026-04-03,Gujarati,2004
+50844,Business,2026-07-22,English,2033
+50845,Education,2026-07-24,Gujarati,2016
+50846,Local News,2026-10-01,Gujarati,2017
+50847,Entertainment,2026-01-23,English,2062
+50848,Education,2026-10-28,Gujarati,2011
+50849,Politics,2025-02-11,Gujarati,2010
+50850,Local News,2025-12-10,Gujarati,2025
+50851,Sports,2025-10-05,Gujarati,2002
+50852,Education,2025-03-09,English,2066
+50853,Business,2026-09-03,Gujarati,2075
+50854,Sports,2026-07-14,English,2061
+50855,Local News,2026-06-08,Gujarati,2060
+50856,Politics,2026-03-19,Gujarati,2008
+50857,Politics,2026-02-25,Gujarati,2042
+50858,Local News,2025-09-23,Gujarati,2007
+50859,Politics,2026-04-23,Gujarati,2023
+50860,Politics,2026-11-13,English,2037
+50861,Business,2025-06-25,Gujarati,2052
+50862,Business,2025-08-25,Gujarati,2021
+50863,Politics,2025-03-18,Gujarati,2020
+50864,Business,2026-09-27,Gujarati,2062
+50865,Politics,2026-01-06,Gujarati,2017
+50866,Local News,2026-02-19,Gujarati,2037
+50867,Lifestyle,2025-07-06,Gujarati,2022
+50868,Sports,2025-01-26,English,2064
+50869,Politics,2026-07-17,Gujarati,2041
+50870,Local News,2026-08-25,Gujarati,2009
+50871,Entertainment,2025-08-27,Gujarati,2012
+50872,Local News,2026-06-17,Gujarati,2073
+50873,Lifestyle,2026-02-04,Gujarati,2071
+50874,Sports,2026-03-26,Gujarati,2058
+50875,Politics,2025-05-01,Gujarati,2006
+50876,Business,2026-03-06,Gujarati,2055
+50877,Entertainment,2025-04-23,Gujarati,2050
+50878,Sports,2025-06-02,English,2071
+50879,Lifestyle,2025-09-07,Gujarati,2037
+50880,Lifestyle,2025-05-30,English,2036
+50881,Politics,2026-09-28,Gujarati,2048
+50882,Politics,2025-01-21,Gujarati,2012
+50883,Local News,2026-09-24,Gujarati,2056
+50884,Business,2025-04-18,English,2038
+50885,Business,2026-09-01,Gujarati,2015
+50886,Local News,2025-08-24,Gujarati,2062
+50887,Lifestyle,2026-10-06,Gujarati,2020
+50888,Local News,2026-01-13,Gujarati,2065
+50889,Education,2025-12-09,Gujarati,2021
+50890,Technology,2025-04-02,Gujarati,2037
+50891,Politics,2025-10-31,Gujarati,2033
+50892,Local News,2026-01-25,English,2055
+50893,Local News,2026-11-19,Gujarati,2014
+50894,Lifestyle,2025-07-04,Gujarati,2019
+50895,Local News,2025-02-27,Gujarati,2015
+50896,Technology,2025-06-27,Gujarati,2018
+50897,Sports,2025-06-19,Gujarati,2034
+50898,Sports,2026-10-25,Gujarati,2044
+50899,Lifestyle,2025-04-16,Gujarati,2065
+50900,Sports,2026-11-25,Gujarati,2032
+50901,Education,2025-03-21,Gujarati,2031
+50902,Sports,2026-07-22,Gujarati,2013
+50903,Politics,2025-10-17,English,2008
+50904,Politics,2025-02-08,Gujarati,2058
+50905,Local News,2026-03-06,Gujarati,2048
+50906,Entertainment,2026-05-25,Gujarati,2040
+50907,local news,2026-08-10,Gujarati,2034
+50908,Sports,2025-05-05,Gujarati,2040
+50909,Politics,2026-03-08,Gujarati,2064
+50910,Business,2026-02-02,Gujarati,2015
+50911,Education,2025-11-06,Gujarati,2038
+50912,Business,2026-09-17,Gujarati,2019
+50913,Lifestyle,2025-10-23,Gujarati,2008
+50914,Politics,2025-09-23,Gujarati,2052
+50915,Politics,2026-01-03,English,2053
+50916,Sports,2026-10-12,Gujarati,2064
+50917,Local News,2026-08-30,English,2002
+50918,Entertainment,2026-05-11,English,2014
+50919,Education,2025-02-26,Gujarati,2044
+50920,Politics,2025-07-30,Gujarati,2061
+50921,Lifestyle,2025-01-11,Gujarati,2071
+50922,Politics,2025-03-08,Gujarati,2060
+50923,Entertainment,2026-08-05,English,2068
+50924,Local News,2026-07-24,Gujarati,2062
+50925,Entertainment,2025-03-13,Gujarati,2024
+50926,Politics,2025-11-17,Gujarati,2044
+50927,Lifestyle,2025-07-15,English,2048
+50928,Lifestyle,2025-02-20,Gujarati,2027
+50929,Sports,2025-09-24,Gujarati,2067
+50930,Sports,2025-03-14,Gujarati,2058
+50931,Entertainment,2026-05-30,Gujarati,2039
+50932,Business,2026-11-07,Gujarati,2036
+50933,Business,2025-10-23,Gujarati,2060
+50934,Business,2025-06-19,Gujarati,2017
+50935,Technology,2025-12-16,Gujarati,2017
+50936,Business,2026-11-07,Gujarati,2031
+50937,Local News,2025-04-22,English,2010
+50938,Lifestyle,2026-04-22,Gujarati,2035
+50939,Local News,2025-03-07,Gujarati,2033
+50940,Politics,2025-07-30,Gujarati,2038
+50941,Lifestyle,2025-11-04,English,2035
+50942,Local News,2025-09-26,Gujarati,2068
+50943,Politics,2025-05-05,Gujarati,2021
+50944,Business,2026-06-28,Gujarati,2031
+50945,Education,2026-04-16,Gujarati,2056
+50946,Politics,2025-11-01,Gujarati,2022
+50947,Sports,2025-10-20,Gujarati,2050
+50948,Politics,2025-02-22,Gujarati,2073
+50949,Sports,2026-04-07,English,2029
+50950,Local News,2025-06-10,Gujarati,2019
+50951,Politics,2025-07-30,English,2015
+50952,Lifestyle,2026-08-25,English,2001
+50953,Entertainment,2026-03-25,Gujarati,2022
+50954,Technology,2026-05-02,Gujarati,2064
+50955,Lifestyle,2025-07-05,Gujarati,2020
+50956,Lifestyle,2025-12-17,Gujarati,2072
+50957,Education,2025-01-10,Gujarati,2072
+50958,Local News,2025-06-21,Gujarati,2052
+50959,Education,2026-07-14,English,2074
+50960,Sports,2025-11-28,Gujarati,2031
+50961,Local News,2026-03-20,Gujarati,2072
+50962,Local News,2026-07-06,Gujarati,2041
+50963,Local News,2026-10-17,Gujarati,2007
+50964,Sports,2025-02-26,Gujarati,2063
+50965,Education,2026-02-11,Gujarati,2072
+50966,Sports,2026-11-27,Gujarati,2067
+50967,Local News,2025-05-20,Gujarati,2032
+50968,Politics,2026-08-24,Gujarati,2008
+50969,Technology,2026-02-10,English,2044
+50970,Sports,2025-08-11,Gujarati,2066
+50971,Sports,2026-07-02,Gujarati,2064
+50972,Education,2026-09-01,Gujarati,2047
+50973,Technology,2025-04-10,Gujarati,2059
+50974,sports,2026-04-22,Gujarati,2003
+50975,Entertainment,2026-10-17,Gujarati,2047
+50976,Local News,2026-04-11,Gujarati,2009
+50977,Lifestyle,2026-01-18,Gujarati,2057
+50978,Business,2025-04-08,Gujarati,2004
+50979,Entertainment,2025-11-11,English,2045
+50980,Politics,2026-09-26,Gujarati,2072
+50981,Entertainment,2026-07-13,Gujarati,2009
+50982,Local News,2025-11-11,Gujarati,2032
+50983,Sports,2025-08-04,Gujarati,2004
+50984,Entertainment,2026-07-16,Gujarati,2054
+50985,Education,2026-11-08,Gujarati,2070
+50986,Local News,2025-07-29,Gujarati,2001
+50987,Technology,2026-07-21,Gujarati,2041
+50988,Local News,2025-08-04,Gujarati,2060
+50989,Business,2026-08-02,Gujarati,2002
+50990,Politics,2026-11-06,Gujarati,2037
+50991,Local News,2026-04-09,Gujarati,2010
+50992,Technology,2025-12-14,English,2070
+50993,Politics,2025-08-08,Gujarati,2039
+50994,Lifestyle,2025-02-11,Gujarati,2040
+50995,Local News,2025-02-06,Gujarati,2075
+50996,Entertainment,2026-08-08,English,2060
+50997,politics,2026-04-08,Gujarati,2024
+50998,Entertainment,2025-06-08,Gujarati,2048
+50999,Lifestyle,2026-01-21,Gujarati,2023
+51000,Business,2026-09-07,Gujarati,2040
+51001,Local News,2026-03-29,Gujarati,2061
+51002,Education,2026-10-03,English,2072
+51003,Entertainment,2025-03-24,Gujarati,2072
+51004,Politics,2025-02-20,Gujarati,2038
+51005,Entertainment,2026-04-11,Gujarati,2068
+51006,Entertainment,2026-02-12,Gujarati,2067
+51007,Education,2026-04-27,English,2041
+51008,Local News,2026-11-18,Gujarati,2003
+51009,Sports,2025-03-18,Gujarati,2009
+51010,Lifestyle,2026-10-13,Gujarati,2050
+51011,Business,2025-02-12,Gujarati,2063
+51012,Sports,2026-01-03,English,2069
+51013,Lifestyle,2026-08-05,Gujarati,2019
+51014,Local News,2026-04-21,English,2068
+51015,Local News,2025-06-05,Gujarati,2062
+51016,Education,2026-02-27,English,2037
+51017,Entertainment,2026-09-23,Gujarati,2029
+51018,Lifestyle,2025-05-23,Gujarati,2036
+51019,Entertainment,2026-10-18,Gujarati,2051
+51020,Local News,2026-04-02,Gujarati,2061
+51021,Local News,2025-03-02,Gujarati,2013
+51022,Politics,2025-08-21,Gujarati,2026
+51023,Lifestyle,2026-08-26,Gujarati,2010
+51024,Politics,2025-08-25,English,2071
+51025,Business,2026-10-24,Gujarati,2031
+51026,Sports,2025-10-21,English,2019
+51027,Politics,2025-08-28,Gujarati,2016
+51028,Local News,2026-08-19,Gujarati,2006
+51029,Entertainment,2026-07-04,Gujarati,2036
+51030,Politics,2025-06-16,Gujarati,2058
+51031,Lifestyle,2026-06-30,Gujarati,2025
+51032,Lifestyle,2025-06-25,Gujarati,2031
+51033,Politics,2026-09-19,English,2048
+51034,Technology,2025-01-06,Gujarati,2027
+51035,Local News,2026-04-08,Gujarati,2056
+51036,Politics,2025-04-19,Gujarati,2025
+51037,Local News,2026-04-19,Gujarati,2034
+51038,Education,2026-11-16,Gujarati,2074
+51039,Entertainment,2026-04-12,English,2063
+51040,Local News,2025-10-31,Gujarati,2043
+51041,Entertainment,2026-07-30,Gujarati,2030
+51042,Entertainment,2025-05-17,Gujarati,2075
+51043,Education,2026-01-15,English,2035
+51044,Business,2026-11-07,Gujarati,2026
+51045,Education,2025-09-06,Gujarati,2045
+51046,Entertainment,2025-01-19,Gujarati,2032
+51047,Politics,2025-11-05,Gujarati,2067
+51048,Education,2025-12-05,Gujarati,2016
+51049,Local News,2026-07-22,Gujarati,2004
+51050,Entertainment,2026-07-17,Gujarati,2033
+51051,Entertainment,2025-08-26,Gujarati,2072
+51052,Local News,2026-06-25,English,2005
+51053,Politics,2025-04-11,English,2061
+51054,Entertainment,2025-05-13,Gujarati,2001
+51055,Technology,2026-02-27,Gujarati,2042
+51056,technology,2026-05-10,English,2034
+51057,Business,2026-07-19,Gujarati,2012
+51058,Local News,2026-03-11,English,2056
+51059,Local News,2025-03-31,Gujarati,2014
+51060,Education,2026-04-18,Gujarati,2033
+51061,Sports,2025-10-28,Gujarati,2042
+51062,Education,2025-07-06,English,2039
+51063,Local News,2025-08-26,Gujarati,2003
+51064,Politics,2026-07-21,Gujarati,2034
+51065,Business,2025-05-05,Gujarati,2050
+51066,Business,2026-01-26,English,2040
+51067,Business,2025-02-27,Gujarati,2055
+51068,Local News,2026-05-22,English,2059
+51069,Education,2025-04-15,Gujarati,2014
+51070,Sports,2026-10-19,Gujarati,2061
+51071,Education,2026-09-09,Gujarati,2068
+51072,Business,2026-08-21,Gujarati,2063
+51073,Sports,2025-09-01,Gujarati,2064
+51074,Entertainment,2026-07-01,Gujarati,2016
+51075,Business,2025-04-05,Gujarati,2049
+51076,Sports,2025-07-22,Gujarati,2035
+51077,Entertainment,2025-04-03,Gujarati,2074
+51078,Politics,2025-02-07,Gujarati,2063
+51079,Lifestyle,2025-09-14,Gujarati,2013
+51080,Local News,2026-02-06,English,2071
+51081,Local News,2026-08-26,Gujarati,2053
+51082,Education,2025-01-25,Gujarati,2041
+51083,Local News,2025-10-12,Gujarati,2034
+51084,Lifestyle,2026-05-15,Gujarati,2037
+51085,Sports,2025-05-21,Gujarati,2058
+51086,Local News,2026-05-31,Gujarati,2058
+51087,Politics,2026-02-03,Gujarati,2042
+51088,Politics,2026-01-29,Gujarati,2075
+51089,Politics,2025-03-29,English,2018
+51090,Politics,2025-04-28,English,2032
+51091,Local News,2026-09-06,Gujarati,2045
+51092,Local News,2026-09-05,Gujarati,2013
+51093,Sports,2025-11-13,Gujarati,2038
+51094,Local News,2026-02-21,Gujarati,2063
+51095,Politics,2026-01-14,Gujarati,2051
+51096,Politics,2025-12-26,Gujarati,2054
+51097,Local News,2026-05-13,Gujarati,2013
+51098,Local News,2026-02-01,Gujarati,2011
+51099,Politics,2025-03-29,Gujarati,2034
+51100,Local News,2025-02-27,Gujarati,2025
+51101,Lifestyle,2026-08-18,Gujarati,2001
+51102,Local News,2026-06-02,Gujarati,2042
+51103,politics,2025-05-19,Gujarati,2057
+51104,Entertainment,2025-02-12,Gujarati,2055
+51105,Sports,2025-06-03,Gujarati,2008
+51106,Politics,2026-02-09,Gujarati,2059
+51107,Education,2026-02-13,Gujarati,2029
+51108,Entertainment,2025-04-29,Gujarati,2012
+51109,Lifestyle,2025-05-04,Gujarati,2036
+51110,Lifestyle,2025-05-26,Gujarati,2017
+51111,Business,2025-11-06,Gujarati,2051
+51112,Entertainment,2025-06-13,Gujarati,2056
+51113,Sports,2025-11-15,Gujarati,2055
+51114,Technology,2025-01-10,Gujarati,2009
+51115,Business,2026-10-17,Gujarati,2027
+51116,Local News,2026-09-16,Gujarati,2038
+51117,Politics,2025-08-25,Gujarati,2074
+51118,Business,2026-07-17,Gujarati,2041
+51119,Sports,2026-01-10,Gujarati,2050
+51120,Education,2025-01-22,English,2026
+51121,Local News,2025-07-18,Gujarati,2023
+51122,Education,2025-02-09,Gujarati,2060
+51123,Politics,2026-05-10,Gujarati,2063
+51124,Business,2026-07-02,Gujarati,2005
+51125,Local News,2026-03-08,Gujarati,2041
+51126,Local News,2025-01-05,Gujarati,2059
+51127,Sports,2025-06-14,English,2012
+51128,Local News,2025-11-24,English,2049
+51129,Local News,2025-04-12,Gujarati,2036
+51130,Education,2025-03-17,Gujarati,2039
+51131,Local News,2025-08-01,Gujarati,2045
+51132,Education,2026-02-18,Gujarati,2066
+51133,Entertainment,2025-03-03,Gujarati,2007
+51134,Politics,2026-11-29,Gujarati,2016
+51135,Technology,2025-11-17,Gujarati,2026
+51136,Education,2025-05-01,Gujarati,2061
+51137,Education,2025-01-15,Gujarati,2045
+51138,Education,2026-10-31,Gujarati,2015
+51139,Business,2026-02-20,Gujarati,2002
+51140,Lifestyle,2026-08-28,Gujarati,2075
+51141,Politics,2026-06-27,Gujarati,2011
+51142,Politics,2026-11-21,Gujarati,2003
+51143,Entertainment,2026-09-14,Gujarati,2031
+51144,Local News,2026-06-20,Gujarati,2042
+51145,Business,2026-08-18,Gujarati,2020
+51146,Local News,2026-08-23,Gujarati,2013
+51147,Local News,2025-06-28,Gujarati,2007
+51148,Technology,2026-02-20,Gujarati,2031
+51149,Politics,2026-11-21,Gujarati,2072
+51150,Local News,2026-08-30,Gujarati,2012
+51151,Entertainment,2025-03-15,Gujarati,2043
+51152,Education,2025-03-19,Gujarati,2015
+51153,Technology,2025-05-20,Gujarati,2051
+51154,Local News,2026-06-03,Gujarati,2005
+51155,Technology,2025-10-03,Gujarati,2016
+51156,Business,2026-03-16,Gujarati,2001
+51157,Education,2025-04-08,Gujarati,2049
+51158,Politics,2025-02-11,Gujarati,2054
+51159,Local News,2026-06-23,Gujarati,2013
+51160,Sports,2025-07-23,Gujarati,2035
+51161,Business,2025-01-31,Gujarati,2022
+51162,Politics,2025-06-01,Gujarati,2004
+51163,Business,2025-08-14,Gujarati,2003
+51164,Entertainment,2025-10-11,Gujarati,2071
+51165,Local News,2026-09-19,Gujarati,2049
+51166,Sports,2025-05-19,Gujarati,2050
+51167,Local News,2026-02-27,Gujarati,2023
+51168,Technology,2025-07-12,Gujarati,2020
+51169,Business,2025-12-15,Gujarati,2060
+51170,Business,2025-07-26,Gujarati,2033
+51171,Lifestyle,2025-08-29,Gujarati,2008
+51172,Entertainment,2026-02-24,Gujarati,2037
+51173,Local News,2026-02-17,Gujarati,2040
+51174,Entertainment,2025-04-05,Gujarati,2043
+51175,Lifestyle,2025-04-20,Gujarati,2041
+51176,Politics,2025-06-18,English,2065
+51177,Business,2026-09-21,Gujarati,2019
+51178,Politics,2025-08-10,Gujarati,2045
+51179,Education,2026-02-08,Gujarati,2067
+51180,Entertainment,2025-11-10,Gujarati,2074
+51181,Lifestyle,2025-09-05,Gujarati,2073
+51182,Entertainment,2025-01-27,English,2055
+51183,Politics,2025-11-05,Gujarati,2009
+51184,Sports,2026-11-30,English,2075
+51185,Lifestyle,2026-10-20,Gujarati,2003
+51186,Local News,2025-07-29,Gujarati,2042
+51187,politics,2026-01-08,Gujarati,2034
+51188,Entertainment,2025-07-20,English,2051
+51189,Sports,2026-10-07,Gujarati,2059
+51190,Politics,2026-01-23,Gujarati,2056
+51191,Local News,2026-10-06,Gujarati,2018
+51192,Local News,2026-08-20,Gujarati,2057
+51193,Entertainment,2025-08-17,English,2057
+51194,Sports,2025-11-16,Gujarati,2002
+51195,Sports,2026-02-03,Gujarati,2048
+51196,Education,2025-06-23,Gujarati,2010
+51197,Local News,2026-08-05,Gujarati,2043
+51198,Entertainment,2026-01-31,Gujarati,2018
+51199,Local News,2025-05-25,Gujarati,2027
+51200,Sports,2025-12-04,Gujarati,2021
+51201,Business,2026-07-29,English,2065
+51202,Entertainment,2025-10-23,English,2068
+51203,Lifestyle,2026-05-12,English,2060
+51204,Local News,2026-11-19,Gujarati,2055
+51205,Politics,2025-08-23,Gujarati,2028
+51206,Sports,2026-11-28,English,2011
+51207,Business,2025-10-17,Gujarati,2043
+51208,Local News,2026-01-28,Gujarati,2032
+51209,Technology,2026-06-25,Gujarati,2022
+51210,Education,2025-02-17,Gujarati,2019
+51211,Sports,2026-05-06,Gujarati,2013
+51212,Sports,2026-02-01,Gujarati,2063
+51213,Politics,2026-04-04,Gujarati,2025
+51214,Business,2026-10-28,Gujarati,2069
+51215,Business,2025-12-06,Gujarati,2051
+51216,Technology,2026-10-10,Gujarati,2013
+51217,Sports,2026-02-01,Gujarati,2005
+51218,Politics,2025-05-31,Gujarati,2032
+51219,Local News,2026-04-02,Gujarati,2007
+51220,Politics,2025-05-13,Gujarati,2072
+51221,Lifestyle,2026-09-21,English,2069
+51222,Education,2025-04-17,Gujarati,2050
+51223,Education,2025-12-15,Gujarati,2022
+51224,Technology,2026-07-28,Gujarati,2066
+51225,Politics,2025-01-07,English,2049
+51226,Entertainment,2025-12-09,Gujarati,2027
+51227,Entertainment,2025-12-20,Gujarati,2066
+51228,Local News,2025-08-25,Gujarati,2016
+51229,Sports,2026-04-16,Gujarati,2043
+51230,Entertainment,2025-08-16,Gujarati,2052
+51231,Technology,2025-09-19,English,2069
+51232,Politics,2025-07-12,Gujarati,2011
+51233,Technology,2026-03-13,Gujarati,2022
+51234,Lifestyle,2026-09-09,Gujarati,2063
+51235,Lifestyle,2025-05-05,Gujarati,2038
+51236,politics,2025-10-14,Gujarati,2057
+51237,Local News,2025-06-07,Gujarati,2059
+51238,Entertainment,2025-06-20,Gujarati,2023
+51239,Local News,2026-11-11,Gujarati,2025
+51240,Politics,2026-05-12,Gujarati,2038
+51241,Education,2026-10-23,Gujarati,2003
+51242,Politics,2026-03-21,English,2060
+51243,Sports,2026-04-11,Gujarati,2009
+51244,Lifestyle,2026-05-16,Gujarati,2071
+51245,Sports,2026-04-02,Gujarati,2059
+51246,Lifestyle,2026-07-29,Gujarati,2027
+51247,Sports,2025-08-16,English,2006
+51248,Local News,2025-03-12,Gujarati,2060
+51249,Politics,2025-12-08,Gujarati,2034
+51250,Local News,2025-01-02,Gujarati,2015
+51251,Local News,2025-02-03,Gujarati,2033
+51252,Technology,2025-02-05,Gujarati,2068
+51253,Lifestyle,2025-02-24,Gujarati,2052
+51254,Politics,2026-05-10,Gujarati,2052
+51255,Politics,2026-02-22,Gujarati,2039
+51256,Entertainment,2026-10-16,Gujarati,2012
+51257,Sports,2025-07-22,Gujarati,2072
+51258,Local News,2025-08-20,English,2056
+51259,Local News,2025-12-09,Gujarati,2039
+51260,Local News,2026-07-01,Gujarati,2055
+51261,Sports,2026-10-13,Gujarati,2028
+51262,Politics,2026-05-25,English,2056
+51263,Education,2025-12-21,Gujarati,2073
+51264,Local News,2026-11-15,Gujarati,2026
+51265,Sports,2025-05-07,English,2001
+51266,Sports,2025-11-26,Gujarati,2056
+51267,Local News,2025-06-22,Gujarati,2064
+51268,Technology,2025-04-27,Gujarati,2062
+51269,Entertainment,2025-10-05,Gujarati,2074
+51270,Technology,2026-06-19,Gujarati,2027
+51271,Sports,2025-08-12,Gujarati,2069
+51272,Sports,2026-07-27,English,2016
+51273,Local News,2026-03-04,Gujarati,2045
+51274,Business,2026-05-10,Gujarati,2067
+51275,Business,2025-06-20,Gujarati,2069
+51276,Sports,2026-08-27,Gujarati,2047
+51277,Politics,2025-05-23,Gujarati,2041
+51278,Local News,2025-09-17,Gujarati,2035
+51279,Politics,2026-07-02,Gujarati,2066
+51280,Local News,2026-04-28,Gujarati,2066
+51281,Business,2025-07-29,English,2018
+51282,Lifestyle,2025-07-04,Gujarati,2011
+51283,Politics,2025-10-30,Gujarati,2062
+51284,Politics,2025-11-09,Gujarati,2061
+51285,Local News,2025-02-11,Gujarati,2008
+51286,Politics,2025-06-19,Gujarati,2037
+51287,Entertainment,2025-04-19,Gujarati,2038
+51288,Politics,2025-04-19,Gujarati,2004
+51289,Lifestyle,2025-09-05,Gujarati,2050
+51290,Technology,2025-01-26,Gujarati,2073
+51291,Sports,2026-04-19,Gujarati,2016
+51292,Lifestyle,2026-04-15,Gujarati,2059
+51293,Business,2025-06-04,Gujarati,2007
+51294,Lifestyle,2026-09-04,Gujarati,2017
+51295,Local News,2026-02-20,Gujarati,2043
+51296,Lifestyle,2025-08-08,Gujarati,2070
+51297,Local News,2025-05-16,Gujarati,2067
+51298,Local News,2025-10-28,Gujarati,2071
+51299,Lifestyle,2026-11-03,Gujarati,2075
+51300,Local News,2025-01-03,Gujarati,2061
+51301,Local News,2025-01-15,Gujarati,2028
+51302,Politics,2025-10-16,Gujarati,2010
+51303,Politics,2026-10-05,Gujarati,2062
+51304,Local News,2025-07-16,Gujarati,2014
+51305,Sports,2026-06-07,Gujarati,2040
+51306,Business,2026-02-06,Gujarati,2057
+51307,Education,2025-05-20,Gujarati,2003
+51308,Politics,2026-09-28,Gujarati,2069
+51309,Technology,2025-04-25,Gujarati,2023
+51310,Business,2025-12-20,Gujarati,2017
+51311,Education,2026-04-09,English,2028
+51312,Education,2026-04-18,Gujarati,2035
+51313,Lifestyle,2026-08-21,Gujarati,2035
+51314,Politics,2026-05-09,Gujarati,2012
+51315,Business,2026-04-05,Gujarati,2015
+51316,Lifestyle,2025-04-17,Gujarati,2036
+51317,Entertainment,2025-08-03,Gujarati,2017
+51318,Politics,2025-08-31,Gujarati,2049
+51319,Business,2025-09-17,Gujarati,2068
+51320,Education,2025-03-21,Gujarati,2002
+51321,Local News,2025-03-08,English,2003
+51322,Entertainment,2025-11-05,Gujarati,2049
+51323,Technology,2026-05-21,Gujarati,2003
+51324,Sports,2026-09-13,Gujarati,2048
+51325,Local News,2026-10-20,Gujarati,2037
+51326,Business,2025-12-03,Gujarati,2035
+51327,Business,2026-09-20,Gujarati,2046
+51328,Sports,2025-11-15,Gujarati,2068
+51329,Entertainment,2025-11-27,Gujarati,2010
+51330,Sports,2025-05-27,Gujarati,2011
+51331,Technology,2026-03-15,Gujarati,2053
+51332,Education,2025-08-05,Gujarati,2004
+51333,Education,2025-12-06,Gujarati,2033
+51334,Sports,2026-10-17,Gujarati,2038
+51335,Local News,2026-01-17,Gujarati,2030
+51336,Entertainment,2025-07-31,Gujarati,2040
+51337,Politics,2026-04-14,Gujarati,2009
+51338,Sports,2026-05-27,Gujarati,2021
+51339,Politics,2026-03-01,English,2001
+51340,Sports,2025-01-30,Gujarati,2073
+51341,Entertainment,2025-06-08,English,2063
+51342,Sports,2025-03-31,English,2020
+51343,Sports,2026-10-31,Gujarati,2003
+51344,Politics,2025-08-06,Gujarati,2021
+51345,Local News,2025-11-28,Gujarati,2072
+51346,Sports,2026-09-23,Gujarati,2061
+51347,Technology,2026-11-24,English,2050
+51348,Technology,2025-06-03,Gujarati,2070
+51349,Lifestyle,2026-08-24,English,2014
+51350,Politics,2026-05-23,Gujarati,2041
+51351,Local News,2026-03-06,Gujarati,2060
+51352,Sports,2025-04-28,Gujarati,2002
+51353,Entertainment,2026-04-29,Gujarati,2033
+51354,Entertainment,2026-03-05,Gujarati,2027
+51355,Education,2025-11-08,Gujarati,2014
+51356,Sports,2026-02-15,Gujarati,2017
+51357,Business,2025-05-28,English,2073
+51358,Lifestyle,2026-03-11,Gujarati,2039
+51359,Local News,2025-04-18,Gujarati,2007
+51360,Education,2025-07-20,Gujarati,2052
+51361,Entertainment,2025-12-12,Gujarati,2045
+51362,Politics,2025-04-24,Gujarati,2030
+51363,Lifestyle,2026-10-01,Gujarati,2030
+51364,Technology,2026-09-12,Gujarati,2041
+51365,Education,2025-11-28,Gujarati,2070
+51366,Politics,2026-02-03,Gujarati,2057
+51367,Politics,2025-07-23,Gujarati,2031
+51368,Entertainment,2025-05-29,Gujarati,2019
+51369,Politics,2026-11-03,Gujarati,2009
+51370,Politics,2025-10-16,Gujarati,2015
+51371,Sports,2026-10-29,Gujarati,2011
+51372,Politics,2025-02-16,Gujarati,2061
+51373,Entertainment,2025-03-16,Gujarati,2044
+51374,Business,2025-11-29,Gujarati,2003
+51375,Politics,2026-07-01,English,2070
+51376,Business,2025-10-24,Gujarati,2012
+51377,Politics,2026-08-11,Gujarati,2049
+51378,Politics,2025-04-03,Gujarati,2001
+51379,Sports,2026-08-22,Gujarati,2045
+51380,Sports,2025-11-07,Gujarati,2042
+51381,Local News,2025-07-19,Gujarati,2069
+51382,Business,2026-03-24,Gujarati,2046
+51383,Local News,2026-06-29,Gujarati,2037
+51384,Business,2026-10-12,Gujarati,2040
+51385,Local News,2025-03-03,Gujarati,2048
+51386,Entertainment,2026-05-07,Gujarati,2032
+51387,Business,2025-08-08,Gujarati,2054
+51388,Politics,2025-12-18,English,2040
+51389,Entertainment,2025-11-19,Gujarati,2073
+51390,Education,2026-06-23,English,2015
+51391,Politics,2025-10-06,Gujarati,2055
+51392,Business,2025-07-15,English,2062
+51393,Education,2025-12-07,English,2054
+51394,Politics,2026-04-13,Gujarati,2074
+51395,Lifestyle,2026-08-15,Gujarati,2033
+51396,Sports,2025-01-04,Gujarati,2041
+51397,Education,2026-02-02,Gujarati,2012
+51398,Technology,2025-02-20,Gujarati,2029
+51399,Lifestyle,2026-03-10,Gujarati,2012
+51400,Business,2026-03-13,Gujarati,2060
+51401,Entertainment,2026-08-21,Gujarati,2059
+51402,Local News,2025-05-15,English,2015
+51403,Local News,2026-07-10,Gujarati,2061
+51404,Technology,2026-04-27,Gujarati,2025
+51405,Local News,2026-04-10,Gujarati,2055
+51406,Education,2026-03-22,Gujarati,2071
+51407,Politics,2026-01-20,Gujarati,2063
+51408,Local News,2025-02-14,English,2014
+51409,Politics,2026-07-23,English,2014
+51410,Sports,2025-10-02,Gujarati,2009
+51411,Politics,2025-03-15,Gujarati,2064
+51412,Local News,2026-03-05,Gujarati,2041
+51413,Lifestyle,2026-10-25,Gujarati,2012
+51414,Education,2026-05-14,Gujarati,2045
+51415,Education,2025-06-21,Gujarati,2040
+51416,Politics,2026-07-25,Gujarati,2045
+51417,Local News,2026-08-15,Gujarati,2048
+51418,Entertainment,2025-08-19,Gujarati,2013
+51419,Politics,2026-01-01,Gujarati,2030
+51420,Sports,2026-08-08,Gujarati,2055
+51421,Lifestyle,2025-04-21,Gujarati,2069
+51422,Politics,2025-09-05,Gujarati,2019
+51423,Lifestyle,2025-11-15,Gujarati,2043
+51424,Local News,2025-01-05,English,2072
+51425,Local News,2025-04-27,Gujarati,2046
+51426,Local News,2026-03-03,English,2018
+51427,Lifestyle,2025-07-04,Gujarati,2044
+51428,Business,2025-06-18,Gujarati,2002
+51429,Education,2025-07-26,Gujarati,2037
+51430,Local News,2025-03-28,Gujarati,2043
+51431,Technology,2026-03-22,Gujarati,2005
+51432,Business,2025-06-30,Gujarati,2016
+51433,Business,2026-04-01,Gujarati,2075
+51434,Education,2026-08-02,Gujarati,2048
+51435,Education,2025-12-01,Gujarati,2035
+51436,Entertainment,2026-10-01,Gujarati,2018
+51437,Politics,2025-05-18,Gujarati,2010
+51438,Technology,2026-11-04,Gujarati,2033
+51439,Local News,2025-08-13,Gujarati,2041
+51440,Lifestyle,2025-07-31,Gujarati,2014
+51441,Local News,2026-11-16,English,2061
+51442,Politics,2025-11-15,Gujarati,2033
+51443,Local News,2026-06-07,Gujarati,2005
+51444,Business,2026-07-15,Gujarati,2011
+51445,Local News,2025-11-10,Gujarati,2065
+51446,Education,2025-08-11,Gujarati,2026
+51447,Entertainment,2025-12-10,Gujarati,2028
+51448,Local News,2025-09-27,Gujarati,2015
+51449,Business,2025-10-19,Gujarati,2061
+51450,Education,2025-06-15,Gujarati,2062
+51451,Technology,2026-10-02,Gujarati,2019
+51452,Local News,2026-02-05,Gujarati,2055
+51453,Lifestyle,2026-07-11,Gujarati,2034
+51454,Politics,2026-04-06,Gujarati,2013
+51455,Entertainment,2025-09-04,English,2060
+51456,Education,2025-08-11,Gujarati,2007
+51457,Sports,2026-11-18,Gujarati,2066
+51458,Politics,2025-01-17,Gujarati,2002
+51459,Entertainment,2025-07-26,Gujarati,2025
+51460,Local News,2026-05-30,Gujarati,2018
+51461,Politics,2026-01-17,Gujarati,2018
+51462,Politics,2026-03-08,Gujarati,2037
+51463,Education,2025-01-16,Gujarati,2057
+51464,Local News,2025-06-03,Gujarati,2030
+51465,Sports,2026-02-23,Gujarati,2039
+51466,Lifestyle,2025-08-08,Gujarati,2073
+51467,Education,2025-11-25,Gujarati,2038
+51468,Business,2026-11-01,Gujarati,2060
+51469,Sports,2026-03-23,Gujarati,2029
+51470,Politics,2026-03-17,Gujarati,2006
+51471,Sports,2025-05-18,Gujarati,2020
+51472,Politics,2026-02-21,Gujarati,2012
+51473,Politics,2026-11-03,Gujarati,2069
+51474,Politics,2026-03-24,English,2002
+51475,Business,2026-07-03,Gujarati,2062
+51476,Local News,2026-10-30,Gujarati,2011
+51477,Politics,2026-09-22,Gujarati,2012
+51478,Technology,2025-08-26,Gujarati,2040
+51479,Politics,2025-07-26,Gujarati,2007
+51480,Entertainment,2025-07-16,Gujarati,2006
+51481,Sports,2026-06-23,Gujarati,2059
+51482,Business,2025-09-21,Gujarati,2005
+51483,Politics,2026-07-29,Gujarati,2045
+51484,Politics,2026-07-14,Gujarati,2009
+51485,Education,2026-04-11,Gujarati,2007
+51486,Sports,2025-03-26,Gujarati,2051
+51487,Politics,2026-05-13,Gujarati,2030
+51488,Local News,2025-05-25,Gujarati,2002
+51489,Sports,2026-01-22,Gujarati,2052
+51490,Politics,2025-06-09,English,2073
+51491,Business,2025-02-13,Gujarati,2043
+51492,Sports,2026-03-21,Gujarati,2029
+51493,Business,2025-11-12,Gujarati,2064
+51494,Education,2026-03-25,Gujarati,2026
+51495,Sports,2025-12-09,Gujarati,2046
+51496,Technology,2025-09-17,Gujarati,2036
+51497,Sports,2025-01-11,English,2055
+51498,Sports,2025-07-13,Gujarati,2039
+51499,Entertainment,2026-09-08,Gujarati,2037
+51500,Business,2026-06-12,Gujarati,2032
